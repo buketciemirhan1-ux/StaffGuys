@@ -1,0 +1,28 @@
+{
+	"schemaVersion": 1,
+	"id": "staffguys",
+	"version": "${version}",
+	"name": "StaffGuys",
+	"description": "Yetkililer için sohbetten ceza kısayolları",
+	"authors": [
+		"StaffGuys"
+	],
+	"contact": {},
+	"license": "CC0-1.0",
+	"icon": "assets/staffguys/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"main": [
+			"com.example.StaffGuys"
+		],
+		"client": [
+			"com.example.client.StaffGuysClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
